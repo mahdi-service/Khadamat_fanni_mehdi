@@ -1,0 +1,60 @@
+@import 'tailwindcss' source('../');
+
+@theme {
+  --font-sans: 'Vazirmatn Variable', Tahoma, system-ui, sans-serif;
+  --color-navy-950: #060f1f;
+  --color-navy-900: #0a1a33;
+  --color-navy-800: #0f2547;
+  --color-navy-700: #16335e;
+  --color-navy-600: #1f4479;
+  --color-gold-300: #ecd593;
+  --color-gold-400: #dfbd68;
+  --color-gold-500: #c9a24a;
+  --color-gold-600: #a9832f;
+  --color-cream: #faf7f0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-cream);
+  color: var(--color-navy-900);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle Persian eight-point star pattern for dark sections */
+.pattern-girih {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c9a24a' stroke-opacity='0.12' stroke-width='1'%3E%3Cpath d='M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z'/%3E%3Cpath d='M13.6 13.6h36.8v36.8H13.6z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 px-6 py-3 font-bold text-navy-950 shadow-lg shadow-gold-500/20 transition hover:bg-gold-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-400/60 px-6 py-3 font-semibold text-gold-300 transition hover:bg-gold-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400;
+}
+
+.eyebrow {
+  @apply inline-flex items-center gap-2 text-sm font-bold text-gold-600;
+}
+
+.eyebrow::before {
+  content: '';
+  @apply inline-block h-px w-8 bg-gold-500;
+}
+
+.section-title {
+  @apply text-3xl font-extrabold leading-snug text-navy-900 sm:text-4xl;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}

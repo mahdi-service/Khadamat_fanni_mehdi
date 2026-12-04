@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://persian-technical-services.netlify.app/sitemap.xml

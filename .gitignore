@@ -6,3 +6,6 @@ dist-ssr
 .env
 .netlify
 .tanstack
+
+.wrangler
+.dev.vars*

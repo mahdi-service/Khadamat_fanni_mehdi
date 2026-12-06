@@ -174,4 +174,3 @@ export function Footer() {
 export function img(file: string, w: number) {
   return `/img/${file}`
 }
-}

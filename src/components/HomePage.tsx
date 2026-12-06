@@ -119,56 +119,68 @@ function Services() {
           </p>
         </div>
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((s, i) => (
-            <li key={s.slug} className={i === 0 ? 'lg:col-span-2' : ''}>
-              <Link
-                to="/services/$slug"
-                params={{ slug: s.slug }}
-                className={`group flex h-full flex-col rounded-3xl border p-7 transition hover:-translate-y-1 hover:shadow-xl ${
-                  i === 0
-                    ? 'pattern-girih border-navy-800 bg-navy-900 text-white'
-                    : 'border-navy-900/10 bg-cream hover:border-gold-400'
-                }`}
-              >
-                <span
-                  className={`grid h-14 w-14 place-items-center rounded-2xl ${
-                    i === 0
-                      ? 'bg-gold-500 text-navy-950'
-                      : 'bg-navy-900 text-gold-400'
-                  }`}
-                >
-                  <Icon name={s.icon} className="h-7 w-7" />
-                </span>
-                <h3 className="mt-5 text-xl font-extrabold">{s.name}</h3>
-                <p
-                  className={`mt-3 flex-1 leading-7 ${i === 0 ? 'text-white/75' : 'text-navy-800/70'}`}
-                >
-                  {s.short}
-                </p>
-                <span
-                  className={`mt-5 inline-flex items-center gap-1 text-sm font-bold ${i === 0 ? 'text-gold-300' : 'text-gold-600'}`}
-                >
-                  جزئیات خدمت
-                  <span aria-hidden="true" className="transition group-hover:-translate-x-1">
-                    ←
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-          <li className="flex flex-col justify-center rounded-3xl border-2 border-dashed border-gold-500/50 p-7 text-center">
-            <p className="text-lg font-bold">
-              خدمت مورد نظرتان را پیدا نکردید؟
-            </p>
-            <p className="mt-2 text-navy-800/70">
-              تماس بگیرید تا راهنمایی‌تان کنیم.
-            </p>
-            <a href={telHref} className="btn-gold mx-auto mt-5">
-              <Icon name="phone" className="h-5 w-5" />
-              تماس بگیرید
-            </a>
-          </li>
-        </ul>
+          
+{services.map((s, i) => (
+  <li key={s.slug} className={i === 0 ? 'lg:col-span-2' : ''}>
+    <Link
+      to="/services/$slug"
+      params={{ slug: s.slug }}
+      className={`group flex h-full flex-col rounded-3xl border p-7 transition hover:-translate-y-1 hover:shadow-xl ${
+        i === 0
+          ? 'pattern-girih border-navy-800 bg-navy-900 text-white'
+          : 'border-navy-900/10 bg-cream hover:border-gold-400'
+      }`}
+    >
+      <span
+        className={`grid h-14 w-14 place-items-center rounded-2xl ${
+          i === 0
+            ? 'bg-gold-500 text-navy-950'
+            : 'bg-navy-900 text-gold-400'
+        }`}
+      >
+        <Icon name={s.icon} className="h-7 w-7" />
+      </span>
+
+      <h3 className="mt-5 text-xl font-extrabold">{s.name}</h3>
+
+      <img
+        src={`/images/services/${s.slug}.jpg`}
+        alt={s.name}
+        loading="lazy"
+        className="mt-5 aspect-video w-full rounded-2xl object-cover"
+      />
+
+      <p
+        className={`mt-3 flex-1 leading-7 ${i === 0 ? 'text-white/75' : 'text-navy-800/70'}`}
+      >
+        {s.short}
+      </p>
+
+      <span
+        className={`mt-5 inline-flex items-center gap-1 text-sm font-bold ${i === 0 ? 'text-gold-300' : 'text-gold-600'}`}
+      >
+        جزئیات خدمت
+        <span aria-hidden="true" className="transition group-hover:-translate-x-1">
+          ←
+        </span>
+      </span>
+    </Link>
+  </li>
+))}
+<li className="flex flex-col justify-center rounded-3xl border-2 border-dashed border-gold-500/50 p-7 text-center">
+  <p className="text-lg font-bold">
+    خدمت مورد نظرتان را پیدا نکردید؟
+  </p>
+  <p className="mt-2 text-navy-800/70">
+    تماس بگیرید تا راهنمایی‌تان کنیم.
+  </p>
+  <a href={telHref} className="btn-gold mx-auto mt-5">
+    <Icon name="phone" className="h-5 w-5" />
+    تماس بگیرید
+  </a>
+</li>
+</ul>
+        
       </div>
     </section>
   )

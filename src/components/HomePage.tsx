@@ -144,7 +144,9 @@ function Services() {
       <h3 className="mt-5 text-xl font-extrabold">{s.name}</h3>
 
       <img
-        src={`/images/services/${s.slug}.jpg`}
+        
+src={`/img/services/${s.slug}.jpg`}
+        
         alt={s.name}
         loading="lazy"
         className="mt-5 aspect-video w-full rounded-2xl object-cover"

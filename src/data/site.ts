@@ -17,7 +17,7 @@ export const site = {
   mapQuery: 'شهر قدس خیابان عدالت مرکز خرید میلاد',
 }
 
-export const telHref = tel:${site.phoneTel}
+export const telHref = `tel:${site.phoneTel}`
 
 export type Service = {
   slug: string

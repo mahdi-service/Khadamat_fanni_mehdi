@@ -4,11 +4,11 @@
 @theme {
   --font-sans: 'Vazirmatn Variable', Tahoma, system-ui, sans-serif;
 
-  --color-navy-950: #b30000;
-  --color-navy-900: #d00000;
-  --color-navy-800: #e00000;
-  --color-navy-700: #ed0000;
-  --color-navy-600: #ff0000;
+  --color-navy-950: #000000;
+  --color-navy-900: #000000;
+  --color-navy-800: #222222;
+  --color-navy-700: #333333;
+  --color-navy-600: #444444;
 
   --color-gold-300: #ff3333;
   --color-gold-400: #e00000;
@@ -26,24 +26,23 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background: var(--color-cream);
-  color: var(--color-navy-900);
+  background: #ffffff;
+  color: #000000;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
-/* Subtle Persian eight-point star pattern for dark sections */
 .pattern-girih {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c9a24a' stroke-opacity='0.12' stroke-width='1'%3E%3Cpath d='M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z'/%3E%3Cpath d='M13.6 13.6h36.8v36.8H13.6z'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 64px 64px;
+  background-image: none;
+  background-color: #ffffff;
 }
 
 .btn-gold {
-  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 px-6 py-3 font-bold text-navy-950 shadow-lg shadow-gold-500/20 transition hover:bg-gold-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400;
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 px-6 py-3 font-bold text-white shadow-lg shadow-gold-500/20 transition hover:bg-gold-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400;
 }
 
 .btn-outline {
-  @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-400/60 px-6 py-3 font-semibold text-gold-300 transition hover:bg-gold-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400;
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-400/60 px-6 py-3 font-semibold text-gold-600 transition hover:bg-gold-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400;
 }
 
 .eyebrow {

@@ -172,5 +172,6 @@ export function Footer() {
 }
 
 export function img(file: string, w: number) {
-  return `/.netlify/images?url=/img/${file}&w=${w}&fm=webp&q=78`
+  return `/img/${file}`
+}
 }

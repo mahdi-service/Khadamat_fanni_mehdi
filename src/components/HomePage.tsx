@@ -25,7 +25,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="pattern-girih relative overflow-hidden bg-navy-900 text-white"
+      className="pattern-girih relative overflow-hidden bg-gold-500 text-white"
     >
       <div className="absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-gold-500/10 blur-3xl" />
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
@@ -192,7 +192,7 @@ function WhyUs() {
   return (
     <section
       id="why"
-      className="pattern-girih bg-navy-900 py-20 text-white sm:py-24"
+      className="pattern-girih bg-white py-20 text-black sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
@@ -213,13 +213,13 @@ function WhyUs() {
                 key={r.title}
                 className="rounded-3xl border border-white/10 bg-white/[0.04] p-6"
               >
-                <span className="text-sm font-black text-gold-500">
+                <span className="text-sm font-black text-black">
                   {new Intl.NumberFormat('fa-IR', { minimumIntegerDigits: 2 }).format(i + 1)}
                 </span>
-                <h3 className="mt-2 text-lg font-bold text-gold-300">
+                <h3 className="mt-2 text-lg font-bold text-black">
                   {r.title}
                 </h3>
-                <p className="mt-2 leading-7 text-white/70">{r.text}</p>
+             <p className="mt-2 leading-7 text-black">{r.text}</p>
               </li>
             ))}
           </ul>
@@ -265,14 +265,13 @@ function Contact() {
   return (
     <section id="contact" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="pattern-girih overflow-hidden rounded-[2rem] bg-navy-900 text-white shadow-2xl">
-          <div className="grid gap-10 p-8 sm:p-12 lg:grid-cols-2 lg:p-16">
-            <div>
-              <span className="eyebrow !text-gold-400">تماس با ما</span>
+        <div className="grid gap-10 p-8 sm:p-12 lg:grid-cols-2 lg:p-16">
+            <div className="pattern-girih overflow-hidden rounded-[2rem] bg-white text-black shadow-2xl">
+              <span className="eyebrow !text-gold-500">تماس با ما</span>
               <h2 className="mt-3 text-3xl font-extrabold leading-snug sm:text-4xl">
                 برای تعمیر و سرویس، همین حالا تماس بگیرید
               </h2>
-              <p className="mt-5 text-lg leading-8 text-white/70">
+              <p className="mt-5 text-lg leading-8 text-black">
                 ثبت درخواست فقط از طریق تماس تلفنی انجام می‌شود. نوع دستگاه و
                 مشکل را بگویید تا زمان مراجعه را با شما هماهنگ کنیم.
               </p>
@@ -297,11 +296,11 @@ function Contact() {
               </a>
             </div>
             <ul className="space-y-4 self-center">
-              <li className="flex gap-4 rounded-2xl border border-white/10 bg-white/5 p-5">
+              <li className="flex gap-4 rounded-2xl border border-white/10 bg-white p-5">
                 <Icon name="pin" className="h-6 w-6 shrink-0 text-gold-400" />
                 <div>
-                  <h3 className="font-bold text-gold-300">آدرس</h3>
-                  <address className="mt-1 not-italic leading-7 text-white/80">
+                  <h3 className="font-bold text-gold-500">آدرس</h3>
+                  <address className="mt-1 not-italic leading-7 text-black">
                     {site.address}
                   </address>
                   <div className="mt-3 flex flex-wrap gap-2 text-sm">
@@ -309,7 +308,7 @@ function Contact() {
                       href={neshanUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="rounded-full border border-gold-400/40 px-3 py-1 text-gold-300 hover:bg-gold-500/10"
+                      className="rounded-full border border-gold-400/40 px-3 py-1 text-gold-500 hover:bg-gold-500/10"
                     >
                       مسیریابی با نشان
                     </a>
@@ -317,25 +316,25 @@ function Contact() {
                       href={mapUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="rounded-full border border-gold-400/40 px-3 py-1 text-gold-300 hover:bg-gold-500/10"
+                      className="rounded-full border border-gold-400/40 px-3 py-1 text-gold-500 hover:bg-gold-500/10"
                     >
                       گوگل‌مپ
                     </a>
                   </div>
                 </div>
               </li>
-              <li className="flex gap-4 rounded-2xl border border-white/10 bg-white/5 p-5">
+              <li className="flex gap-4 rounded-2xl border border-white/10 bg-white p-5">
                 <Icon name="clock" className="h-6 w-6 shrink-0 text-gold-400" />
                 <div>
                   <h3 className="font-bold text-gold-300">ساعات کاری</h3>
-                  <p className="mt-1 text-white/80">{site.hours}</p>
+                  <p className="mt-1 text-black">{site.hours}</p>
                 </div>
               </li>
-              <li className="flex gap-4 rounded-2xl border border-white/10 bg-white/5 p-5">
+              <li className="flex gap-4 rounded-2xl border border-white/10 bg-white p-5">
                 <Icon name="star" className="h-6 w-6 shrink-0 text-gold-400" />
                 <div>
                   <h3 className="font-bold text-gold-300">محدوده خدمات</h3>
-                  <p className="mt-1 text-white/80">
+                  <p className="mt-1 text-black">
                     سراسر شهر قدس و مناطق اطراف
                   </p>
                 </div>

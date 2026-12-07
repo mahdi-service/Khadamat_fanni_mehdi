@@ -68,10 +68,10 @@ function About() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
         <div className="order-2 lg:order-1">
           <img
-            src={img('about.png', 800)}
-            srcSet={`${img('about.png', 480)} 480w, ${img('about.png', 800)} 800w, ${img('about.png', 1100)} 1100w`}
+            src={img('about.jpg', 800)}
+            srcSet={`${img('about.jpg', 480)} 480w, ${img('about.jpg', 800)} 800w, ${img('about.jpg', 1100)} 1100w`}
             sizes="(min-width: 1024px) 45vw, 92vw"
-            alt="کارگاه خدمات فنی مهدی با ابزار و قطعات تعمیر"
+            alt="کارگاه خدمات فنی مهدی"
             width={1200}
             height={896}
             loading="lazy"
@@ -326,5 +326,4 @@ function Contact() {
       </div>
     </section>
   )
-        }
-                    
+}

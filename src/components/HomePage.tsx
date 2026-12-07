@@ -18,6 +18,18 @@ export function HomePage() {
       </main>
       <Footer />
       <MobileCallBar />
+
+      <div className="flex justify-center bg-white py-6">
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          aria-label="بازگشت به بالای صفحه"
+          className="inline-flex items-center gap-2 rounded-full bg-[#d00000] px-7 py-3 font-bold text-white shadow-lg transition hover:bg-[#b30000]"
+        >
+          <span className="text-xl">↑</span>
+          بازگشت به بالای صفحه
+        </button>
+      </div>
     </>
   )
 }
@@ -68,9 +80,7 @@ function About() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
         <div className="order-2 lg:order-1">
           <img
-            src={img('about.jpg', 800)}
-            srcSet={`${img('about.jpg', 480)} 480w, ${img('about.jpg', 800)} 800w, ${img('about.jpg', 1100)} 1100w`}
-            sizes="(min-width: 1024px) 45vw, 92vw"
+            src="/img/services/about.jpg"
             alt="کارگاه خدمات فنی مهدی"
             width={1200}
             height={896}
@@ -326,4 +336,4 @@ function Contact() {
       </div>
     </section>
   )
-}
+                  }

@@ -18,18 +18,6 @@ export function HomePage() {
       </main>
       <Footer />
       <MobileCallBar />
-
-      <div className="flex justify-center bg-white py-6">
-        <button
-          type="button"
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          aria-label="بازگشت به بالای صفحه"
-          className="inline-flex items-center gap-2 rounded-full bg-[#d00000] px-7 py-3 font-bold text-white shadow-lg transition hover:bg-[#b30000]"
-        >
-          <span className="text-xl">↑</span>
-          بازگشت به بالای صفحه
-        </button>
-      </div>
     </>
   )
 }

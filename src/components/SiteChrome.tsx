@@ -205,7 +205,19 @@ export function Footer() {
       </div>
 
       <div className="border-t border-[#d00000]/20 py-5 text-center text-xs text-black">
-        © {new Intl.DateTimeFormat('fa-IR', { year: 'numeric' }).format(new Date())} {site.name} — همه حقوق محفوظ است.
+        <p>
+          © {new Intl.DateTimeFormat('fa-IR', { year: 'numeric' }).format(new Date())} {site.name} — همه حقوق محفوظ است.
+        </p>
+
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          aria-label="بازگشت به بالای صفحه"
+          className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#d00000] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#b30000]"
+        >
+          <span className="text-lg">↑</span>
+          بازگشت به بالای صفحه
+        </button>
       </div>
     </footer>
   )
@@ -213,4 +225,4 @@ export function Footer() {
 
 export function img(file: string, w: number) {
   return `/img/${file}`
-            }
+  }

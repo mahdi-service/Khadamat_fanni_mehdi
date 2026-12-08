@@ -1,3 +1,4 @@
+
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import { site } from '../data/site'
 import { NotFoundPage } from '../components/NotFoundPage'
@@ -17,6 +18,7 @@ export const Route = createRootRoute({
       { name: 'theme-color', content: '#0a1a33' },
       { name: 'geo.region', content: 'IR-23' },
       { name: 'geo.placename', content: 'شهر قدس، تهران' },
+      { name: 'google-site-verification', content: 'EOQMCZ3mGRYY-7w7rWR9jEnDEpgoA3RWSGtEAAdvJhQ' },
       { property: 'og:site_name', content: site.name },
       { property: 'og:locale', content: 'fa_IR' },
       { property: 'og:title', content: site.title },

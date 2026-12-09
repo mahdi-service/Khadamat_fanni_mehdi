@@ -1,11 +1,12 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://persian-technical-services.netlify.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/water-heater</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/package-boiler</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/air-conditioner</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/water-pump</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/water-tank</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/gas-appliances</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://persian-technical-services.netlify.app/services/plumbing</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/water-heater</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/package-boiler</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/air-conditioner</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/water-pump</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/water-tank</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/gas-appliances</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://khadamat-fanni-mehdi.z7702603.workers.dev/services/plumbing</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

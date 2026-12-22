@@ -3,7 +3,7 @@
 export const site = {
   name: 'خدمات فنی مهدی',
   nameLatin: 'Mehdi Technical Services',
-  url: 'https://persian-technical-services.netlify.app',
+  url: 'https://khadamat-fanni-mehdi.z7702603.workers.dev',
   title: 'خدمات فنی مهدی | تعمیرات و خدمات فنی ساختمان در شهر قدس',
   description:
     'خدمات فنی مهدی در شهر قدس؛ تعمیر، نصب و سرویس سیستم‌های گرمایش، سرمایش، آب و گاز ساختمان با عیب‌یابی دقیق و قیمت شفاف.',
